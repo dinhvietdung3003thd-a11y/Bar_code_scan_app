@@ -1,0 +1,114 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*# dependencies
+
+node_modules/
+
+# Expo
+
+.expo/
+.expo-shared/
+
+# build
+
+dist/
+web-build/
+
+# logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+
+.env
+.env.local
+.env.development
+.env.production
+
+# macOS
+
+.DS_Store
+
+# Windows
+
+Thumbs.db
+
+# editor
+
+.vscode/
+.idea/
+
+# TypeScript
+
+*.tsbuildinfo
+
+# Android / iOS (Expo không cần commit)
+
+android/
+ios/
+
+# cache
+
+.cache/
+.tmp/
+
+# package lock (tuỳ chọn, nếu muốn sạch)
+
+# package-lock.json
+
+# yarn.lock
+
+# expo dev files
+
+.expo-settings.json
+
+# debug
+
+*.log
+
+# assets tạm
+
+*.tmp
+
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+app-example
+
+# generated native folders
+/ios
+/android
